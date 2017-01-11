@@ -1,3 +1,1 @@
-# Resources
-
-* [Annotated source code](yang_parser)
+Nothing here yet.
