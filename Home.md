@@ -1,1 +1,3 @@
-Welcome to the yang-parser-coffee wiki!
+# Resources
+
+* [Annotated source code](yang_parser)
